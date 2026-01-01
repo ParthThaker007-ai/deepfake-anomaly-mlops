@@ -1,0 +1,12 @@
+numpy
+opencv-python
+torch
+torchvision
+scikit-learn
+matplotlib
+mlflow
+fastapi
+uvicorn
+pydantic
+dvc
+pytest
